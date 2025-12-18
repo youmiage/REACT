@@ -1,0 +1,163 @@
+/* =====================
+   Variables de couleurs
+===================== */
+:root {
+  --color-bg-light: #f0f2f5;
+  --color-text-light: #1a1a1a;
+  --color-bg-dark: #18191a;
+  --color-text-dark: #e4e6eb;
+  --color-primary: #4a90e2;
+  --color-secondary: #f5a623;
+  --color-button-hover: #357ab8;
+  --color-card-light: #ffffff;
+  --color-card-dark: #242526;
+}
+
+/* =====================
+   Styles globaux
+===================== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+input, button {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* =====================
+   Thèmes
+===================== */
+.light-theme {
+  background-color: var(--color-bg-light);
+  color: var(--color-text-light);
+  min-height: 100vh;
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.dark-theme {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-dark);
+  min-height: 100vh;
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+/* =====================
+   Boutons
+===================== */
+button {
+  padding: 6px 14px;
+  margin: 5px 0;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: var(--color-button-hover);
+  transform: translateY(-1px);
+}
+
+/* =====================
+   Barre de recherche
+===================== */
+input[type="text"] {
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-width: 400px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+input[type="text"]:focus {
+  border-color: var(--color-primary);
+}
+
+/* =====================
+   Liste utilisateurs
+===================== */
+
+
+
+
+/* =====================
+   Détails utilisateur
+===================== */
+
+
+/* =====================
+   Timer
+===================== */
+p {
+  font-size: 0.95rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* =====================
+   Responsive
+===================== */
+@media (max-width: 600px) {
+  input[type="text"] {
+    width: 100%;
+  }
+
+  
+}
+/* Container pour la grille */
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* 3 colonnes si possible */
+  gap: 20px; /* espace entre les cartes */
+}
+
+/* Carte utilisateur */
+.user-card {
+  padding: 15px 20px;
+  border-radius: 10px;
+  background-color: var(--color-card-light);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+   margin-left: 20px;
+}
+
+.dark-theme .user-card {
+  background-color: var(--color-card-dark);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+/* Boutons dans les cartes */
+.user-card button {
+  margin-top: 10px;
+  background-color: var(--color-secondary);
+}
+
+.user-card button:hover {
+  background-color: #d18b15;
+}
+
+/* Détails utilisateurs */
+.user-card .details {
+  margin-top: 10px;
+  padding-left: 10px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
